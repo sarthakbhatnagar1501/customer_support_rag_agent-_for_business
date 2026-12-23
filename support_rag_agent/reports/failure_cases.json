@@ -1,0 +1,34 @@
+[
+  {
+    "type": "stress",
+    "question": "What is your refund window?",
+    "status": "clarify",
+    "answer": "I couldn't find that in the knowledge base. Could you rephrase, or tell me which topic it relates to (closest: Cancelling an order, Refund policy)?",
+    "top_hits": [
+      [
+        "01_refund_policy#1",
+        0.243
+      ],
+      [
+        "10_order_cancellation#1",
+        0.219
+      ]
+    ]
+  },
+  {
+    "type": "stress",
+    "question": "How long do refunds take to arrive?",
+    "status": "clarify",
+    "answer": "I couldn't find that in the knowledge base. Could you rephrase, or tell me which topic it relates to (closest: Cancelling an order, Refund policy)?",
+    "top_hits": [
+      [
+        "01_refund_policy#1",
+        0.197
+      ],
+      [
+        "10_order_cancellation#1",
+        0.177
+      ]
+    ]
+  }
+]
